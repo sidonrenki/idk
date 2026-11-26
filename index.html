@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sidon's Travels</title>
+  <meta name="description" content="Places I have visited, places I recommend, and how to reach me.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+</head>
+<body>
+
+  <!-- ===== Header / navigation ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top">🧭 Sidon's Travels</a>
+
+      <!-- CSS-only mobile menu toggle (no JavaScript) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span></label>
+
+      <nav class="nav-links" aria-label="Main">
+        <a href="#visited">Visited</a>
+        <a href="#recommendations">Recommendations</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Notes from the road</p>
+        <h1>Collecting places, <br>one trip at a time.</h1>
+        <p class="lead">
+          A small log of where I have been, what I would go back for,
+          and the spots I tell friends not to miss.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#visited">See where I've been</a>
+          <a class="btn btn-ghost" href="#recommendations">Get recommendations</a>
+        </div>
+        <ul class="stats" aria-label="Travel stats">
+          <li><strong>6</strong><span>countries</span></li>
+          <li><strong>3</strong><span>continents</span></li>
+          <li><strong>12</strong><span>cities</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Visited ===== -->
+    <section id="visited" class="section">
+      <div class="container">
+        <header class="section-head">
+          <h2>Visited</h2>
+          <p>Places I have been so far. Replace these with your own trips.</p>
+        </header>
+
+        <div class="card-grid">
+          <!-- To use a photo instead of the gradient, add an image to images/
+               and replace the <div class="card-media ..."> with:
+               <img class="card-media" src="images/kyoto.jpg" alt="Temple in Kyoto"> -->
+          <article class="card">
+            <div class="card-media g-1" aria-hidden="true">⛩️</div>
+            <div class="card-body">
+              <p class="card-meta">Japan · Apr 2024</p>
+              <h3>Kyoto</h3>
+              <p>Early-morning walk through Fushimi Inari before the crowds, then tofu lunch in Arashiyama.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media g-2" aria-hidden="true">🌋</div>
+            <div class="card-body">
+              <p class="card-meta">Iceland · Aug 2023</p>
+              <h3>Reykjavík &amp; the Ring Road</h3>
+              <p>Eight days of waterfalls, black-sand beaches and a midnight sun that never quite set.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media g-3" aria-hidden="true">🚋</div>
+            <div class="card-body">
+              <p class="card-meta">Portugal · Oct 2023</p>
+              <h3>Lisbon</h3>
+              <p>Tram 28, pastéis de nata in Belém and sunset from the Miradouro da Senhora do Monte.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media g-4" aria-hidden="true">🏜️</div>
+            <div class="card-body">
+              <p class="card-meta">Morocco · Mar 2023</p>
+              <h3>Marrakech</h3>
+              <p>Lost (on purpose) in the medina, then a night under the stars in the Agafay desert.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media g-5" aria-hidden="true">🏔️</div>
+            <div class="card-body">
+              <p class="card-meta">Sweden · Feb 2025</p>
+              <h3>Abisko</h3>
+              <p>Northern lights from the Aurora Sky Station and far too many cups of hot lingonberry.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media g-6" aria-hidden="true">🌮</div>
+            <div class="card-body">
+              <p class="card-meta">Mexico · Dec 2024</p>
+              <h3>Mexico City</h3>
+              <p>Street tacos at every corner, Frida Kahlo's Casa Azul and the canals of Xochimilco.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Recommendations ===== -->
+    <section id="recommendations" class="section section-alt">
+      <div class="container">
+        <header class="section-head">
+          <h2>Recommendations</h2>
+          <p>If you only have time for a few things, start here.</p>
+        </header>
+
+        <div class="rec-list">
+          <article class="rec">
+            <div class="rec-badge">Must see</div>
+            <h3>Fushimi Inari, Kyoto</h3>
+            <p>Go at sunrise. The first 20 minutes are crowded; keep climbing and you will have the gates to yourself.</p>
+            <ul class="tags"><li>Hiking</li><li>Culture</li><li>Free</li></ul>
+          </article>
+
+          <article class="rec">
+            <div class="rec-badge">Food</div>
+            <h3>Time Out Market, Lisbon</h3>
+            <p>A good one-stop sampler of Lisbon's best kitchens. Try the bifana and finish with ginjinha.</p>
+            <ul class="tags"><li>Food</li><li>Budget-friendly</li></ul>
+          </article>
+
+          <article class="rec">
+            <div class="rec-badge">Nature</div>
+            <h3>Abisko National Park, Sweden</h3>
+            <p>One of the most reliable places in Europe to see the aurora. Visit between December and March.</p>
+            <ul class="tags"><li>Northern lights</li><li>Winter</li></ul>
+          </article>
+
+          <article class="rec">
+            <div class="rec-badge">Road trip</div>
+            <h3>Iceland's South Coast</h3>
+            <p>Seljalandsfoss, Skógafoss and Reynisfjara in one long day. Rent a car and start early.</p>
+            <ul class="tags"><li>Driving</li><li>Waterfalls</li></ul>
+          </article>
+        </div>
+
+        <h3 class="subhead">Quick tips</h3>
+        <ul class="tips">
+          <li><span>🎒</span> Pack one outfit fewer than you think you need.</li>
+          <li><span>🗺️</span> Download offline maps before you land.</li>
+          <li><span>💳</span> Carry a card with no foreign transaction fees.</li>
+          <li><span>🕖</span> Popular sights are best right at opening time.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section">
+      <div class="container contact">
+        <div>
+          <header class="section-head left">
+            <h2>Contact</h2>
+            <p>Planning a trip and want advice, or have a place I should add to my list? Get in touch.</p>
+          </header>
+
+          <!-- Replace the placeholder address and profile links below with your own. -->
+          <ul class="contact-list">
+            <li><span>✉️</span> <a href="mailto:you@example.com">you@example.com</a></li>
+            <li><span>📷</span> <a href="https://instagram.com/your-handle" rel="noopener">Instagram</a></li>
+            <li><span>💻</span> <a href="https://github.com/your-username" rel="noopener">GitHub</a></li>
+          </ul>
+        </div>
+
+        <!-- GitHub Pages cannot run server code, so this form opens the visitor's
+             email app (mailto). To receive submissions directly instead, point
+             action at a form service such as Formspree:
+             <form action="https://formspree.io/f/YOUR_ID" method="POST"> -->
+        <form class="contact-form" action="mailto:you@example.com" method="post" enctype="text/plain">
+          <label>
+            Name
+            <input type="text" name="name" required autocomplete="name">
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required autocomplete="email">
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Sidon's Travels · <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
